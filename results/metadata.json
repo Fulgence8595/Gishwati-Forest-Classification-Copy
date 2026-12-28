@@ -1,0 +1,39 @@
+{
+  "seed": 42,
+  "scale": 10000.0,
+  "block": 256,
+  "patch": 128,
+  "features": [
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "B8",
+    "B8A",
+    "B11",
+    "B12",
+    "NDVI",
+    "NDWI",
+    "NDBI",
+    "NDMI",
+    "NDRE"
+  ],
+  "classes": [
+    "Water",
+    "Trees",
+    "Crops",
+    "Built-up",
+    "Bare ground",
+    "Rangeland"
+  ],
+  "selected": "U-Net",
+  "temperatures": {
+    "U-Net": 0.8502550451206473,
+    "DeepLabV3Plus": 0.9734257360515083,
+    "SegFormer": 0.9896738155253247,
+    "RF": 0.8275910140304781
+  },
+  "independent_validation": false
+}
